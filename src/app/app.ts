@@ -9,4 +9,29 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('pizzaapp');
-}
+  boolean =false;
+
+  sid:number = 100
+  sname:string='raj'
+  mycls:string='hi'
+  url:string="http://google.com"
+abc:string="font-weight:bold";
+  // myfunc(){
+  //   let mycls={
+  //     hi:true,
+  //     welcome:true
+  //   };
+  //   return mycls;
+
+  // }
+  // myfunc(){
+  //   let mycls={
+  //     hi:true,
+  //     welcome:true
+  //   };
+  //   return mycls;
+
+  // }}
+  // stylefunc(){
+  //   let mycss=font-weight:'bold'
+   }

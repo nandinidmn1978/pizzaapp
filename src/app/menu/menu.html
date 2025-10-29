@@ -1,0 +1,31 @@
+<p>menu works!</p>
+<style>
+    .col{
+        background-color: tomato;
+    }
+</style>
+<!-- <table border=1>
+    <tr><th>pizzaid</th><th>pizzaname</th><th>description</th><th>price</th><th></th></tr>
+    <tr *ngFor="let item of pizzadetails;let ctr=odd" [class.col]="ctr">
+    <td>{{ctr}}-{{item.pizzaid}}</td><td>{{item.pizzaname}}</td><td>{{item.description}}</td><td>{{item.price}}</td>
+    </tr>
+    </table>
+     -->
+
+     {{res}}
+<div class="row">
+    <div class="col-md-4" *ngFor = "let a of pizzadetails">   
+      <div><img src={{a.pimage}} style=width:500px/></div> 
+      <div>{{a.pizzaid}}</div> 
+      <div>{{a.pizzaname|uppercase }}</div> 
+      <div>{{a.description}}</div>  
+      <div style="text-decoration: line-through;">{{a.price | currency:'INR'}}</div>  
+      <div>{{a.price | discount | currency:'INR'}}</div>     
+      <button  routerLink="/cart" [queryParams]="{a1:a.pizzaid,a2:a.pizzaname,a3:a.description,a4:a.price,a5:a.pimage}"class="btn btn-primary">Order</button>
+    
+    </div>
+    </div>
+      
+
+
+        
